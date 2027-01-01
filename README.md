@@ -56,7 +56,20 @@ This project focuses on Tata Motors data analysis using Microsoft Power BI.
 
 ### Project File
 TATA MOTORS 2.pbix
+## 4. Airbnb Power BI Dashboard
 
+### Project Overview
+Airbnb Data Analysis Dashboard using Power BI.
+
+### Key Analysis
+- Guest Analysis
+- Property Analysis
+- Room and Bedroom Analysis
+- Amenities Analysis
+- Revenue Insights
+
+### Project File
+airbnb.pbix
 ### Tools Used
 - Microsoft Power BI
 - Power Query
