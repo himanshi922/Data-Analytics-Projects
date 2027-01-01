@@ -43,3 +43,21 @@ File: BANK_ANALYTICS.pbix
 
 ## About Me
 Aspiring Data Analyst passionate about data visualization and business intelligence.
+## 3. Tata Motors Power BI Dashboard
+
+### Project Overview
+This project focuses on Tata Motors data analysis using Microsoft Power BI.
+
+### Key Analysis
+- Sales Analysis
+- Revenue Analysis
+- Business Performance
+- Data Visualization
+
+### Project File
+TATA MOTORS 2.pbix
+
+### Tools Used
+- Microsoft Power BI
+- Power Query
+- DAX
