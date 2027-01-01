@@ -16,3 +16,30 @@ MOBILE.pbix
 - Brand Performance
 - Revenue Analysis
 - Customer Insights
+# Power BI Data Analytics Projects
+
+Welcome to my Power BI Data Analytics Portfolio!
+
+## Projects
+
+### 1. Mobile Power BI Dashboard
+- Mobile Sales Analysis
+- Brand Performance
+- Revenue Analysis
+
+File: MOBILE.pbix
+
+### 2. Bank Analytics Dashboard
+- Banking Data Analysis
+- Customer Insights
+- Financial Performance
+
+File: BANK_ANALYTICS.pbix
+
+## Tools Used
+- Microsoft Power BI
+- Power Query
+- DAX
+
+## About Me
+Aspiring Data Analyst passionate about data visualization and business intelligence.
